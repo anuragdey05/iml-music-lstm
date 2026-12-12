@@ -1,0 +1,167 @@
+{
+  "common_test_targets": 18937,
+  "models": {
+    "L32": {
+      "seq_len": 32,
+      "cross_entropy": 3.2693395614624023,
+      "perplexity": 26.293968057752405,
+      "top1": 0.12610234320163727,
+      "top5": 0.426730751991272
+    },
+    "L128": {
+      "seq_len": 128,
+      "cross_entropy": 3.264920949935913,
+      "perplexity": 26.17804153316779,
+      "top1": 0.13069652020931244,
+      "top5": 0.4366055727005005
+    }
+  },
+  "baselines": {
+    "unigram": {
+      "cross_entropy": 3.9791336059570312,
+      "perplexity": 53.47068746801641,
+      "top1": 0.03427153080701828,
+      "top5": 0.14094100892543793
+    },
+    "bigram": {
+      "cross_entropy": 3.7722835540771484,
+      "perplexity": 43.479238751177654,
+      "top1": 0.0716058537364006,
+      "top5": 0.25225749611854553
+    }
+  },
+  "generation": [
+    {
+      "seed_id": 0,
+      "test_piece_index": 15,
+      "real_continuation": {
+        "unique_pitches": 34,
+        "pitch_entropy_bits": 4.596050301885254,
+        "immediate_repeat_rate": 0.0,
+        "longest_same_pitch_run": 1,
+        "repeated_4gram_share": 0.030456852791878153,
+        "pitch_range": 36
+      },
+      "greedy": {
+        "unique_pitches": 2,
+        "pitch_entropy_bits": 1.0,
+        "immediate_repeat_rate": 0.0,
+        "longest_same_pitch_run": 1,
+        "repeated_4gram_share": 0.9898477157360406,
+        "pitch_range": 12
+      },
+      "T0.7": {
+        "unique_pitches": 35,
+        "pitch_entropy_bits": 3.869867839518649,
+        "immediate_repeat_rate": 0.12562814070351758,
+        "longest_same_pitch_run": 3,
+        "repeated_4gram_share": 0.25380710659898476,
+        "pitch_range": 65
+      },
+      "T1.0": {
+        "unique_pitches": 38,
+        "pitch_entropy_bits": 4.685266280645182,
+        "immediate_repeat_rate": 0.03015075376884422,
+        "longest_same_pitch_run": 3,
+        "repeated_4gram_share": 0.010152284263959421,
+        "pitch_range": 66
+      },
+      "T1.3": {
+        "unique_pitches": 52,
+        "pitch_entropy_bits": 5.253674930856301,
+        "immediate_repeat_rate": 0.02512562814070352,
+        "longest_same_pitch_run": 2,
+        "repeated_4gram_share": 0.0,
+        "pitch_range": 81
+      }
+    },
+    {
+      "seed_id": 1,
+      "test_piece_index": 12,
+      "real_continuation": {
+        "unique_pitches": 38,
+        "pitch_entropy_bits": 4.903530599513988,
+        "immediate_repeat_rate": 0.010050251256281407,
+        "longest_same_pitch_run": 2,
+        "repeated_4gram_share": 0.045685279187817285,
+        "pitch_range": 49
+      },
+      "greedy": {
+        "unique_pitches": 4,
+        "pitch_entropy_bits": 1.2579475764741048,
+        "immediate_repeat_rate": 0.005025125628140704,
+        "longest_same_pitch_run": 2,
+        "repeated_4gram_share": 0.9543147208121827,
+        "pitch_range": 19
+      },
+      "T0.7": {
+        "unique_pitches": 23,
+        "pitch_entropy_bits": 3.1632752140562017,
+        "immediate_repeat_rate": 0.07537688442211055,
+        "longest_same_pitch_run": 5,
+        "repeated_4gram_share": 0.09644670050761417,
+        "pitch_range": 45
+      },
+      "T1.0": {
+        "unique_pitches": 44,
+        "pitch_entropy_bits": 4.727594184254506,
+        "immediate_repeat_rate": 0.03015075376884422,
+        "longest_same_pitch_run": 2,
+        "repeated_4gram_share": 0.0,
+        "pitch_range": 65
+      },
+      "T1.3": {
+        "unique_pitches": 48,
+        "pitch_entropy_bits": 5.219083692297914,
+        "immediate_repeat_rate": 0.02512562814070352,
+        "longest_same_pitch_run": 2,
+        "repeated_4gram_share": 0.0,
+        "pitch_range": 63
+      }
+    },
+    {
+      "seed_id": 2,
+      "test_piece_index": 19,
+      "real_continuation": {
+        "unique_pitches": 50,
+        "pitch_entropy_bits": 5.136303708794159,
+        "immediate_repeat_rate": 0.0,
+        "longest_same_pitch_run": 1,
+        "repeated_4gram_share": 0.0,
+        "pitch_range": 67
+      },
+      "greedy": {
+        "unique_pitches": 4,
+        "pitch_entropy_bits": 1.111116839218866,
+        "immediate_repeat_rate": 0.0,
+        "longest_same_pitch_run": 1,
+        "repeated_4gram_share": 0.9746192893401016,
+        "pitch_range": 24
+      },
+      "T0.7": {
+        "unique_pitches": 31,
+        "pitch_entropy_bits": 3.8885305905922403,
+        "immediate_repeat_rate": 0.09547738693467336,
+        "longest_same_pitch_run": 3,
+        "repeated_4gram_share": 0.060913705583756306,
+        "pitch_range": 60
+      },
+      "T1.0": {
+        "unique_pitches": 53,
+        "pitch_entropy_bits": 5.330364653436776,
+        "immediate_repeat_rate": 0.020100502512562814,
+        "longest_same_pitch_run": 2,
+        "repeated_4gram_share": 0.0,
+        "pitch_range": 60
+      },
+      "T1.3": {
+        "unique_pitches": 56,
+        "pitch_entropy_bits": 5.408413008209541,
+        "immediate_repeat_rate": 0.01507537688442211,
+        "longest_same_pitch_run": 2,
+        "repeated_4gram_share": 0.0,
+        "pitch_range": 69
+      }
+    }
+  ]
+}

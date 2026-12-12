@@ -1,0 +1,48 @@
+{
+  "config": {
+    "cache": "cache/maestro_pitches.npz",
+    "seq_len": 32,
+    "max_train_windows": 100000,
+    "hidden": 256,
+    "layers": 2,
+    "epochs": 10,
+    "batch": 256,
+    "lr": 0.002,
+    "patience": 3,
+    "name": "L32",
+    "seed": 0
+  },
+  "data": {
+    "train_windows": 107629,
+    "val_windows": 3679,
+    "test_windows": 2453,
+    "train_stride": 7
+  },
+  "test": {
+    "cross_entropy": 3.251807928085327,
+    "perplexity": 25.837009171675497,
+    "top1": 0.12963718175888062,
+    "top5": 0.4504688084125519
+  },
+  "val": {
+    "cross_entropy": 3.358705759048462,
+    "perplexity": 28.75195483085218,
+    "top1": 0.11796683818101883,
+    "top5": 0.41668930649757385
+  },
+  "baselines_test": {
+    "unigram": {
+      "cross_entropy": 3.9879508018493652,
+      "perplexity": 53.944233600524996,
+      "top1": 0.03383611887693405,
+      "top5": 0.1357521414756775
+    },
+    "bigram": {
+      "cross_entropy": 3.762118101119995,
+      "perplexity": 43.03949149687262,
+      "top1": 0.0811251550912857,
+      "top5": 0.2633509933948517
+    }
+  },
+  "params": 897152
+}

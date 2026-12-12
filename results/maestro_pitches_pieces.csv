@@ -1,0 +1,201 @@
+key,split,composer,title,midi,duration_s,n_notes
+train/0000,train,Wolfgang Amadeus Mozart,"Sonata in C Minor, K. 457, 1st mov.",2013/ORIG-MIDI_01_7_7_13_Group__MID--AUDIO_11_R1_2013_wav--2.midi,239.547036094,2214
+train/0001,train,Ludwig van Beethoven,"Sonata No. 17, Op. 31 No. 2 in D Minor ""Tempest"", I. Largo-Allegro",2017/MIDI-Unprocessed_050_PIANO050_MID--AUDIO-split_07-06-17_Piano-e_3-01_wav--2.midi,376.117815133,2787
+train/0002,train,Leoš Janáček,In the Mists,2018/MIDI-Unprocessed_Recital9-11_MID--AUDIO_10_R1_2018_wav--1.midi,855.393108281,4480
+train/0003,train,Alexander Scriabin,"Etude Op. 2 No.1;  Etudes Op. 8, Nos. 5, 11 and 12",2013/ORIG-MIDI_03_7_8_13_Group__MID--AUDIO_19_R2_2013_wav--3.midi,563.904350625,5362
+train/0004,train,Frédéric Chopin,"12 Etudes, Op. 25",2004/MIDI-Unprocessed_SMF_05_R1_2004_01_ORIG_MID--AUDIO_05_R1_2004_03_Track03_wav.midi,327.327025835,5938
+train/0005,train,Franz Schubert,"Impromptu Op. 142 No. 3, in B-Flat Major, D935",2011/MIDI-Unprocessed_10_R2_2011_MID--AUDIO_R2-D3_10_Track10_wav.midi,696.215917031,6377
+train/0006,train,Alexander Scriabin,"Sonata No. 5 in F-sharp Minor, Op. 53",2004/MIDI-Unprocessed_SMF_07_R1_2004_01_ORIG_MID--AUDIO_07_R1_2004_12_Track12_wav.midi,659.835660317,7516
+train/0007,train,Franz Schubert,Sonata in A Min.,2006/MIDI-Unprocessed_22_R2_2006_01_ORIG_MID--AUDIO_22_R2_2006_02_Track02_wav.midi,794.52912,6715
+train/0008,train,Franz Liszt,"Tarantella, Venezia e Napoli in G Minor, S.159",2017/MIDI-Unprocessed_047_PIANO047_MID--AUDIO-split_07-06-17_Piano-e_2-04_wav--4.midi,504.102230742,7342
+train/0009,train,Franz Schubert,"Sonata in D Major, D850",2004/MIDI-Unprocessed_XP_15_R2_2004_01_ORIG_MID--AUDIO_15_R2_2004_04_Track04_wav.midi,440.98053671,5596
+train/0010,train,Alban Berg,Sonata Op. 1,2017/MIDI-Unprocessed_066_PIANO066_MID--AUDIO-split_07-07-17_Piano-e_3-02_wav--3.midi,464.649432608,3326
+train/0011,train,Franz Liszt,"Grandes Etudes de Paganini, S. 141",2018/MIDI-Unprocessed_Recital1-3_MID--AUDIO_01_R1_2018_wav--3.midi,1610.85576094,18867
+train/0012,train,Ludwig van Beethoven,"Sonata No. 32 in C minor, Op. 111",2018/MIDI-Unprocessed_Recital13-15_MID--AUDIO_15_R1_2018_wav--3.midi,1590.10257656,12957
+train/0013,train,Claude Debussy,"Images, Book II, ""Poissons d'or""",2008/MIDI-Unprocessed_06_R2_2008_01-05_ORIG_MID--AUDIO_06_R2_2008_wav--5.midi,219.9784125,2809
+train/0014,train,Franz Schubert,Impromptu Op. 90 No. 2 in E-flat Major,2008/MIDI-Unprocessed_12_R2_2008_01-04_ORIG_MID--AUDIO_12_R2_2008_wav--2.midi,274.862171719,3122
+train/0015,train,Joseph Haydn,Son. Hob. XVI:52,2006/MIDI-Unprocessed_02_R1_2006_01-04_ORIG_MID--AUDIO_02_R1_2006_01_Track01_wav.midi,960.620032969,7000
+train/0016,train,Franz Schubert,"Impromptu Op.142 No.3, in B-Flat Major, D935",2013/ORIG-MIDI_03_7_8_13_Group__MID--AUDIO_19_R2_2013_wav--1.midi,445.906338281,3877
+train/0017,train,Ludwig van Beethoven,"Sonata No. 17, Op. 31 No. 2 in D Minor ""Tempest"", I. Largo-Allegro",2017/MIDI-Unprocessed_057_PIANO057_MID--AUDIO-split_07-07-17_Piano-e_1-07_wav--2.midi,384.556876346,2831
+train/0018,train,Alexander Scriabin,Fantasy Op. 28 in B Minor,2013/ORIG-MIDI_02_7_10_13_Group_MID--AUDIO_11_R3_2013_wav--3.midi,512.164284844,6498
+train/0019,train,Franz Schubert / Leopold Godowsky,Moment Musical Op. 94 No. 3 in F-sharp Minor,2015/MIDI-Unprocessed_R1_D2-21-22_mid--AUDIO-from_mp3_21_R1_2015_wav--4.midi,126.815625,1487
+train/0020,train,Johann Sebastian Bach,"Prelude and Fugue in D Major, WTC II, BWV 874",2011/MIDI-Unprocessed_01_R1_2011_MID--AUDIO_R1-D1_03_Track03_wav.midi,171.830757656,872
+train/0021,train,Wolfgang Amadeus Mozart,"Sonata in F Major, K280",2004/MIDI-Unprocessed_XP_14_R1_2004_04_ORIG_MID--AUDIO_14_R1_2004_06_Track06_wav.midi,114.696242842,1231
+train/0022,train,Modest Mussorgsky,Pictures at an Exhibition,2004/MIDI-Unprocessed_XP_21_R1_2004_03_ORIG_MID--AUDIO_21_R1_2004_04_Track04_wav.midi,1976.93006547,15805
+train/0023,train,Franz Liszt,Annes de Pelerinage III: Le jeux d'eau a la Villa d'Este,2011/MIDI-Unprocessed_17_R2_2011_MID--AUDIO_R2-D5_03_Track03_wav.midi,428.272808906,6016
+train/0024,train,Domenico Scarlatti,"Sonata in B Minor, L. 33",2009/MIDI-Unprocessed_09_R1_2009_01-04_ORIG_MID--AUDIO_09_R1_2009_09_R1_2009_02_WAV.midi,167.319544219,844
+train/0025,train,Johannes Brahms,"Sonata in F Minor, Op. 5",2004/MIDI-Unprocessed_SMF_07_R1_2004_01_ORIG_MID--AUDIO_07_R1_2004_04_Track04_wav.midi,994.140229671,6106
+train/0026,train,Johann Sebastian Bach,"Prelude and Fugue in G Major, WTC I",2008/MIDI-Unprocessed_12_R1_2008_01-04_ORIG_MID--AUDIO_12_R1_2008_wav--2.midi,220.113294844,2358
+train/0027,train,Frédéric Chopin,"Ballade No. 1 in G Minor, Op. 23",2011/MIDI-Unprocessed_04_R2_2011_MID--AUDIO_R2-D2_03_Track03_wav.midi,538.139152031,5031
+train/0028,train,Franz Schubert,"Sonata in D Major, D850",2004/MIDI-Unprocessed_XP_15_R2_2004_01_ORIG_MID--AUDIO_15_R2_2004_01_Track01_wav.midi,396.018062513,5644
+train/0029,train,Giuseppe Verdi / Franz Liszt,Rigoletto Parap.,2006/MIDI-Unprocessed_15_R1_2006_01-05_ORIG_MID--AUDIO_15_R1_2006_04_Track04_wav.midi,423.490495313,5323
+train/0030,train,Franz Liszt,"Grandes études de Paganini, No. 3 ""La campanella"", S.141/3",2017/MIDI-Unprocessed_054_PIANO054_MID--AUDIO-split_07-07-17_Piano-e_1-02_wav--3.midi,264.791437558,4187
+train/0031,train,Johann Sebastian Bach,"Prelude and Fugue in G-sharp Minor, WTC II, BWV 887",2015/MIDI-Unprocessed_R1_D1-1-8_mid--AUDIO-from_mp3_03_R1_2015_wav--1.midi,472.302083333,2893
+train/0032,train,Frédéric Chopin,Etude Op. 25 No. 11 in A Minor,2017/MIDI-Unprocessed_051_PIANO051_MID--AUDIO-split_07-06-17_Piano-e_3-02_wav--3.midi,219.964734133,3214
+train/0033,train,Muzio Clementi,Sonata in F# Min,2006/MIDI-Unprocessed_15_R1_2006_01-05_ORIG_MID--AUDIO_15_R1_2006_01_Track01_wav.midi,649.095237656,5065
+train/0034,train,Johann Sebastian Bach,"Prelude and Fugue in G Minor, WTC II, BWV 885",2015/MIDI-Unprocessed_R1_D2-13-20_mid--AUDIO-from_mp3_15_R1_2015_wav--1.midi,330.161458333,2178
+train/0035,train,Claude Debussy,"""Feux d'artifice"" from Book II",2008/MIDI-Unprocessed_10_R3_2008_01-05_ORIG_MID--AUDIO_10_R3_2008_wav--4.midi,242.752161094,3054
+train/0036,train,Franz Schubert,"Sonata in G Major, D894",2004/MIDI-Unprocessed_XP_20_R2_2004_01_ORIG_MID--AUDIO_20_R1_2004_01_Track01_wav.midi,754.754183725,5678
+train/0037,train,Frédéric Chopin,"Complete Etudes, Opus 25",2004/MIDI-Unprocessed_SMF_17_R1_2004_04_ORIG_MID--AUDIO_17_R1_2004_09_Track09_wav.midi,1203.88854254,15256
+train/0038,train,Frédéric Chopin,Etude Op. 10 No. 1 in C Major,2017/MIDI-Unprocessed_059_PIANO059_MID--AUDIO-split_07-07-17_Piano-e_2-03_wav--3.midi,114.474866421,1386
+train/0039,train,Pyotr Ilyich Tchaikovsky,"Dumka, Op.59",2009/MIDI-Unprocessed_13_R1_2009_01-03_ORIG_MID--AUDIO_13_R1_2009_13_R1_2009_01_WAV.midi,499.677652031,4272
+train/0040,train,Nikolai Medtner,"Three Fairy Tales ""Skazki"" from Op. 34",2018/MIDI-Unprocessed_Recital16_MID--AUDIO_16_R1_2018_wav--2.midi,727.833139688,7149
+train/0041,train,Ludwig van Beethoven,"Sonata Op. 81 No. 26, 'Les Adieux'",2004/MIDI-Unprocessed_SMF_17_R1_2004_01-03_ORIG_MID--AUDIO_17_R1_2004_02_Track02_wav--2.midi,370.492842696,3291
+train/0042,train,Felix Mendelssohn,"Variations Serieuses, Op. 54",2011/MIDI-Unprocessed_23_R3_2011_MID--AUDIO_R3-D8_05_Track05_wav.midi,706.74074625,7732
+train/0043,train,Claude Debussy,"Barcarolle, Op. 60",2015/MIDI-Unprocessed_R1_D1-1-8_mid--AUDIO-from_mp3_02_R1_2015_wav--3.midi,482.755208333,4788
+train/0044,train,Johann Sebastian Bach,"Prelude and Fugue in A Minor, WTC II, BWV 889",2011/MIDI-Unprocessed_15_R1_2011_MID--AUDIO_R1-D6_07_Track07_wav.midi,244.373420156,1623
+train/0045,train,Henry Purcell,"Suite in C Major, Z. 666 (Complete)",2014/MIDI-UNPROCESSED_21-22_R1_2014_MID--AUDIO_21_R1_2014_wav--7.midi,538.800209063,2350
+train/0046,train,Alexander Scriabin,"Sonata No. 5, Op. 53",2014/MIDI-UNPROCESSED_21-22_R1_2014_MID--AUDIO_22_R1_2014_wav--4.midi,644.840434219,8071
+train/0047,train,Frédéric Chopin,Etude Op. 25 No. 11 in A Minor,2011/MIDI-Unprocessed_16_R1_2011_MID--AUDIO_R1-D6_13_Track13_wav.midi,213.302404219,3366
+train/0048,train,Ludwig van Beethoven,"Sonata No. 23 in F Minor, Op. 57 (Complete)",2015/MIDI-Unprocessed_R1_D1-9-12_mid--AUDIO-from_mp3_10_R1_2015_wav--3.midi,1251.28854167,13128
+train/0049,train,Johann Sebastian Bach / Ferruccio Busoni,"""Wachet  auf, ruft uns die Stimme' BWV 645",2004/MIDI-Unprocessed_XP_10_R1_2004_01-02_ORIG_MID--AUDIO_10_R1_2004_01_Track01_wav.midi,202.363719265,931
+train/0050,train,Franz Schubert,"Sonata in B-flat Major, D960",2004/MIDI-Unprocessed_XP_14_R2_2004_01_ORIG_MID--AUDIO_14_R2_2004_01_Track01_wav.midi,902.321056094,7759
+train/0051,train,Johann Sebastian Bach,"Prelude and Fugue in C-sharp Major, WTC I, BWV 848",2017/MIDI-Unprocessed_059_PIANO059_MID--AUDIO-split_07-07-17_Piano-e_2-03_wav--1.midi,194.047126088,2242
+train/0052,train,Johann Sebastian Bach,"Prelude and Fugue in E Major, WTC I, BWV 854  ",2015/MIDI-Unprocessed_R1_D1-1-8_mid--AUDIO-from_mp3_04_R1_2015_wav--1.midi,159.4875,1198
+train/0053,train,Frédéric Chopin,"Nocturne in C-Sharp Minor, Op. Posth.",2014/MIDI-UNPROCESSED_04-05_R1_2014_MID--AUDIO_05_R1_2014_wav--6.midi,230.862482812,934
+train/0054,train,Frédéric Chopin,"Sonata No. 3 in B Minor, Op. 58",2004/MIDI-Unprocessed_XP_09_R1_2004_05_ORIG_MID--AUDIO_09_R1_2004_07_Track07_wav.midi,154.986722275,1398
+train/0055,train,Franz Schubert,"Impromptu Op. 142 No. 1, in F Minor, D935",2011/MIDI-Unprocessed_03_R2_2011_MID--AUDIO_R2-D1_07_Track07_wav.midi,537.582261562,5978
+train/0056,train,Johann Sebastian Bach,"Prelude and Fugue in B-flat Minor, WTC I, BWV 867",2013/ORIG-MIDI_02_7_7_13_Group__MID--AUDIO_15_R1_2013_wav--1.midi,316.22831625,1519
+train/0057,train,Franz Liszt,"Études d'exécution transcendante, No. 4, ""Mazeppa"" S.139/4",2017/MIDI-Unprocessed_045_PIANO045_MID--AUDIO-split_07-06-17_Piano-e_2-01_wav--4.midi,394.658322575,6604
+train/0058,train,Franz Schubert,Impromptu Op. 90 No. 1 in C Minor,2008/MIDI-Unprocessed_03_R2_2008_01-03_ORIG_MID--AUDIO_03_R2_2008_wav--1.midi,532.502138437,4968
+train/0059,train,Ludwig van Beethoven,"Thirty-Two Variations in C minor, WoO 80    ",2015/MIDI-Unprocessed_R2_D1-2-3-6-7-8-11_mid--AUDIO-from_mp3_11_R2_2015_wav--1.midi,687.135416667,7293
+train/0060,train,Frédéric Chopin,"Scherzo No. 2 in B-flat Major, Op. 31",2017/MIDI-Unprocessed_057_PIANO057_MID--AUDIO-split_07-07-17_Piano-e_1-07_wav--5.midi,581.174502658,5821
+train/0061,train,Wolfgang Amadeus Mozart,"Sonata in D Major, K.311",2009/MIDI-Unprocessed_05_R1_2009_01-02_ORIG_MID--AUDIO_05_R1_2009_05_R1_2009_01_WAV.midi,792.420414844,7267
+train/0062,train,Ludwig van Beethoven,"Sonata No. 7, Op. 10 No. 3 in D Major, I. Presto",2017/MIDI-Unprocessed_067_PIANO067_MID--AUDIO-split_07-07-17_Piano-e_3-03_wav--2.midi,289.1011475,3545
+train/0063,train,Franz Liszt,"Hungarian Rhapsody No. 6, S.244/6",2017/MIDI-Unprocessed_081_PIANO081_MID--AUDIO-split_07-09-17_Piano-e_2_-02_wav--4.midi,386.800455096,5337
+train/0064,train,Franz Schubert,"Impromptu Op. 90 No. 3, in G-flat Major, D899",2011/MIDI-Unprocessed_09_R2_2011_MID--AUDIO_R2-D3_04_Track04_wav.midi,320.318857031,2587
+train/0065,train,Frédéric Chopin,Etude Op. 25 No. 1 in A-flat Major,2017/MIDI-Unprocessed_056_PIANO056_MID--AUDIO-split_07-07-17_Piano-e_1-05_wav--2.midi,147.718293271,1937
+train/0066,train,Johann Sebastian Bach,"Prelude and Fugue in E-flat Major, WTC II, BWV 876",2011/MIDI-Unprocessed_13_R1_2011_MID--AUDIO_R1-D5_02_Track02_wav.midi,226.341921094,1628
+train/0067,train,Johann Sebastian Bach,"Prelude and Fugue in D Major, Book II",2018/MIDI-Unprocessed_Recital17-19_MID--AUDIO_17_R1_2018_wav--1.midi,313.288949531,2404
+train/0068,train,Frédéric Chopin,Etude Op. 25 No. 11,2013/ORIG-MIDI_02_7_8_13_Group__MID--AUDIO_08_R2_2013_wav--2.midi,193.874004844,3259
+train/0069,train,Wolfgang Amadeus Mozart,"Sonata in C Major, K 330, I. Allegro moderato",2015/MIDI-Unprocessed_R1_D2-13-20_mid--AUDIO-from_mp3_20_R1_2015_wav--2.midi,257.267708333,2390
+train/0070,train,Johann Sebastian Bach,"Prelude and Fugue in G Major, WTC I, BWV 860",2015/MIDI-Unprocessed_R1_D2-21-22_mid--AUDIO-from_mp3_21_R1_2015_wav--1.midi,199.409375,2373
+train/0071,train,Claude Debussy,"Preludes, Book II, L 123, IV. «Les fées sont d'exquises danseuses»",2015/MIDI-Unprocessed_R1_D1-1-8_mid--AUDIO-from_mp3_02_R1_2015_wav--4.midi,173.302083333,1615
+train/0072,train,Ludwig van Beethoven,"Thirty-Two Variations in C minor, WoO 80",2013/ORIG-MIDI_02_7_10_13_Group_MID--AUDIO_14_R3_2013_wav--1.midi,590.600370937,7395
+train/0073,train,Claude Debussy,"Images, Book I, ""Reflets dans l'eau""",2008/MIDI-Unprocessed_06_R2_2008_01-05_ORIG_MID--AUDIO_06_R2_2008_wav--4.midi,281.579579531,2019
+train/0074,train,Pyotr Ilyich Tchaikovsky / Mikhail Pletnev,Concert Suite from the Ballet Nutcracker,2004/MIDI-Unprocessed_SMF_16_R1_2004_01-08_ORIG_MID--AUDIO_16_R1_2004_13_Track13_wav.midi,969.764233204,12854
+train/0075,train,Robert Schumann,Fantasie Op. 17,2018/MIDI-Unprocessed_Recital17-19_MID--AUDIO_17_R1_2018_wav--4.midi,1894.08063797,13850
+train/0076,train,Wolfgang Amadeus Mozart,"Sonata in D Major, K. 576, I - Allegro",2013/ORIG-MIDI_01_7_7_13_Group__MID--AUDIO_12_R1_2013_wav--2.midi,214.958385469,2097
+train/0077,train,Ludwig van Beethoven,"Sonata No. 21 in C Major, Op. 53, ""Waldstein"", First Movement",2011/MIDI-Unprocessed_18_R1_2011_MID--AUDIO_R1-D7_08_Track08_wav.midi,489.6789975,6591
+train/0078,train,Franz Schubert,"Impromptu Op. 142 No. 3 in B-flat Major, D. 935",2017/MIDI-Unprocessed_080_PIANO080_MID--AUDIO-split_07-09-17_Piano-e_1-06_wav--1.midi,551.678920692,5389
+train/0079,train,Sergei Rachmaninoff,Sonata Op. 36,2006/MIDI-Unprocessed_03_R1_2006_01-05_ORIG_MID--AUDIO_03_R1_2006_05_Track05_wav.midi,1040.69473922,11691
+train/0080,train,Johann Sebastian Bach,"Prelude and Fugue in A Major, WTC I, BWV 864",2015/MIDI-Unprocessed_R1_D2-13-20_mid--AUDIO-from_mp3_16_R1_2015_wav--1.midi,211.635416667,1799
+train/0081,train,Frédéric Chopin,Sonata No. 3,2006/MIDI-Unprocessed_20_R1_2006_01-04_ORIG_MID--AUDIO_20_R1_2006_04_Track04_wav.midi,1611.38460656,13058
+train/0082,train,Franz Schubert,"Impromptu Op. 142 No. 3 in B-flat Major, D. 935",2017/MIDI-Unprocessed_074_PIANO074_MID--AUDIO-split_07-08-17_Piano-e_2-04_wav--2.midi,680.221025875,6304
+train/0083,train,Ludwig van Beethoven,"Thirty-Two Variations in C Minor, WoO 80",2017/MIDI-Unprocessed_080_PIANO080_MID--AUDIO-split_07-09-17_Piano-e_1-06_wav--2.midi,630.186014637,7299
+train/0084,train,Franz Schubert,"Sonata in C Minor, D. 958",2009/MIDI-Unprocessed_12_R2_2009_01_ORIG_MID--AUDIO_12_R2_2009_12_R2_2009_01_WAV.midi,493.521141094,4878
+train/0085,train,Frédéric Chopin,Barcarolle in F#,2006/MIDI-Unprocessed_13_R1_2006_01-06_ORIG_MID--AUDIO_13_R1_2006_06_Track06_wav.midi,486.925260938,4771
+train/0086,train,Joseph Haydn,"Sonata in E-flat Major, Hob. XVI:52, First Movement",2011/MIDI-Unprocessed_12_R1_2011_MID--AUDIO_R1-D4_13_Track13_wav.midi,330.695449219,3311
+train/0087,train,Ludwig van Beethoven,"Sonata No. 17 in D minor, Op. 31 No. 2, 1st mov.",2013/ORIG-MIDI_02_7_6_13_Group__MID--AUDIO_08_R1_2013_wav--2.midi,340.150567969,2804
+train/0088,train,Sergei Rachmaninoff,"Moments Musicaux, Op. 16",2011/MIDI-Unprocessed_17_R3_2011_MID--AUDIO_R3-D6_03_Track03_wav.midi,380.377557656,2696
+train/0089,train,Franz Schubert,Impromptu Op. 142 No. 3 in B-flat Major,2013/ORIG-MIDI_02_7_8_13_Group__MID--AUDIO_11_R2_2013_wav--1.midi,474.560155781,3752
+train/0090,train,Franz Schubert,"Sonata in C Minor, D958",2004/MIDI-Unprocessed_XP_06_R2_2004_01_ORIG_MID--AUDIO_06_R2_2004_02_Track02_wav.midi,525.664047577,2770
+train/0091,train,Franz Schubert,"Sonata in G Major, D 894",2004/MIDI-Unprocessed_XP_17_R2_2004_01_ORIG_MID--AUDIO_17_R2_2004_03_Track03_wav.midi,224.28886826,2681
+train/0092,train,Johann Sebastian Bach,"Chromatic Fantasy and Fugue in D Minor, BWV 903",2015/MIDI-Unprocessed_R2_D2-19-21-22_mid--AUDIO-from_mp3_19_R2_2015_wav--1.midi,711.303125,5095
+train/0093,train,Claude Debussy,L'isle joyeuse,2014/MIDI-UNPROCESSED_06-08_R1_2014_MID--AUDIO_07_R1_2014_wav--6.midi,363.915234375,4678
+train/0094,train,Claude Debussy,Three Etudes,2006/MIDI-Unprocessed_05_R1_2006_01-05_ORIG_MID--AUDIO_05_R1_2006_02_Track02_wav.midi,727.226836875,5469
+train/0095,train,Isaac Albéniz,"Evocacion from ""Iberia""",2009/MIDI-Unprocessed_14_R1_2009_01-05_ORIG_MID--AUDIO_14_R1_2009_14_R1_2009_02_WAV.midi,316.343166563,1427
+train/0096,train,Ludwig van Beethoven,"Sonata No. 24 in F-sharp Major, Op. 78",2011/MIDI-Unprocessed_24_R1_2011_MID--AUDIO_R1-D9_09_Track09_wav.midi,397.693245469,3957
+train/0097,train,Domenico Scarlatti,"Sonata in C Minor, K. 84",2014/MIDI-UNPROCESSED_09-10_R1_2014_MID--AUDIO_10_R1_2014_wav--1.midi,79.7421745313,877
+train/0098,train,Johann Sebastian Bach,"Italian Concerto, BWV 971",2018/MIDI-Unprocessed_Recital13-15_MID--AUDIO_14_R1_2018_wav--1.midi,732.789064219,6393
+train/0099,train,Franz Liszt,Tarantella,2015/MIDI-Unprocessed_R1_D2-13-20_mid--AUDIO-from_mp3_18_R1_2015_wav--4.midi,545.376041667,7757
+train/0100,train,Franz Schubert,"Sonata in A Minor, D. 845",2009/MIDI-Unprocessed_09_R2_2009_01_ORIG_MID--AUDIO_09_R2_2009_09_R2_2009_01_WAV.midi,463.744194375,4172
+train/0101,train,Franz Schubert,"Sonata in G Major, D. 896",2009/MIDI-Unprocessed_19_R2_2009_01_ORIG_MID--AUDIO_19_R2_2009_19_R2_2009_03_WAV.midi,241.472782031,2719
+train/0102,train,Franz Schubert,"Sonata in B-flat Major, D960",2004/MIDI-Unprocessed_XP_16_R2_2004_01_ORIG_MID--AUDIO_16_R2_2004_02_Track02_wav.midi,572.456644581,2279
+train/0103,train,Claude Debussy,Les Collines d'Anacapri from Book I,2008/MIDI-Unprocessed_10_R3_2008_01-05_ORIG_MID--AUDIO_10_R3_2008_wav--2.midi,176.46349875,1573
+train/0104,train,Franz Schubert,"Sonata in A Minor, D. 846",2009/MIDI-Unprocessed_09_R2_2009_01_ORIG_MID--AUDIO_09_R2_2009_09_R2_2009_02_WAV.midi,398.837742187,3953
+train/0105,train,Nikolai Medtner,"Sonata Tragica, Op. 39, No. 5",2014/MIDI-UNPROCESSED_09-10_R1_2014_MID--AUDIO_10_R1_2014_wav--5.midi,609.916590938,7458
+train/0106,train,Johann Sebastian Bach,"Prelude and Fugue in D Major, WTC II, BWV 874",2011/MIDI-Unprocessed_01_R1_2011_MID--AUDIO_R1-D1_02_Track02_wav.midi,153.460049531,1574
+train/0107,train,Frédéric Chopin,"Ballade No. 4 in F Minor, Op. 52",2008/MIDI-Unprocessed_12_R3_2008_01-04_ORIG_MID--AUDIO_12_R3_2008_wav--2.midi,616.031702344,5963
+train/0108,train,Muzio Clementi,"Sonata Bb, Op. 24, No. 2",2009/MIDI-Unprocessed_18_R1_2009_01-03_ORIG_MID--AUDIO_18_R1_2009_18_R1_2009_02_WAV.midi,668.431489688,5983
+train/0109,train,Frédéric Chopin,Etude Op. 25 No. 10 in B Minor,2011/MIDI-Unprocessed_20_R1_2011_MID--AUDIO_R1-D8_03_Track03_wav.midi,243.747085312,3615
+train/0110,train,Johann Sebastian Bach,"Prelude and Fugue in E-flat Minor WTC I, BWV 853",2017/MIDI-Unprocessed_058_PIANO058_MID--AUDIO-split_07-07-17_Piano-e_2-02_wav--1.midi,511.423776062,2140
+train/0111,train,Johann Strauss / Alfred Grünfeld,"Soiree de Vienne, Op. 56 (Concert Paraphrase on the overture from Die Fledermaus)",2015/MIDI-Unprocessed_R1_D2-21-22_mid--AUDIO-from_mp3_21_R1_2015_wav--5.midi,373.027083333,5146
+train/0112,train,Domenico Scarlatti,"Sonata in D Major, K. 119",2009/MIDI-Unprocessed_01_R1_2009_01-04_ORIG_MID--AUDIO_01_R1_2009_01_R1_2009_02_WAV.midi,136.354030313,2196
+train/0113,train,Frédéric Chopin,"Scherzo No. 4 in E Major, Op. 54",2015/MIDI-Unprocessed_R1_D2-13-20_mid--AUDIO-from_mp3_15_R1_2015_wav--5.midi,665.485416667,5938
+train/0114,train,Frédéric Chopin,"Sonata in B Minor, Op. 58",2004/MIDI-Unprocessed_XP_18_R1_2004_04_ORIG_MID--AUDIO_18_R1_2004_07_Track07_wav.midi,1442.05450661,12936
+train/0115,train,Leoš Janáček,"In the Mists, I. Andante  ",2015/MIDI-Unprocessed_R1_D2-13-20_mid--AUDIO-from_mp3_19_R1_2015_wav--4.midi,217.770833333,1129
+train/0116,train,Frédéric Chopin,"Barcarolle, Op. 60",2009/MIDI-Unprocessed_10_R1_2009_03-05_ORIG_MID--AUDIO_10_R1_2009_10_R1_2009_03_WAV.midi,553.574499844,4724
+train/0117,train,Frédéric Chopin,Etude Op. 25 No. 6 in G-sharp Minor,2011/MIDI-Unprocessed_06_R1_2011_MID--AUDIO_R1-D2_16_Track16_wav.midi,110.455284844,2383
+train/0118,train,Georges Bizet / Vladimir Horowitz,Carmen Variations,2017/MIDI-Unprocessed_051_PIANO051_MID--AUDIO-split_07-06-17_Piano-e_3-02_wav--5.midi,231.487113571,4243
+train/0119,train,Robert Schumann,"Kreisleriana, Op. 16",2004/MIDI-Unprocessed_SMF_17_R1_2004_01-02_ORIG_MID--AUDIO_20_R2_2004_04_Track04_wav.midi,700.849428215,5485
+train/0120,train,Johannes Brahms,"Variations on a Theme by Paganini, Op. 35 Book II",2015/MIDI-Unprocessed_R2_D2-19-21-22_mid--AUDIO-from_mp3_21_R2_2015_wav--3.midi,636.198958333,8020
+train/0121,train,George Frideric Handel,"Suite No. 2 in F Major, HWV 427 (Complete)",2017/MIDI-Unprocessed_079_PIANO079_MID--AUDIO-split_07-09-17_Piano-e_1-04_wav--1.midi,453.091796933,2973
+train/0122,train,Ludwig van Beethoven,"Sonata in D minor, Op. 31, No. 2",2004/MIDI-Unprocessed_XP_21_R1_2004_02_ORIG_MID--AUDIO_21_R1_2004_02_Track02_wav.midi,497.066909717,3837
+train/0123,train,Johann Sebastian Bach,"Partita No. 4 in D Major, BWV 828",2018/MIDI-Unprocessed_Chamber4_MID--AUDIO_11_R3_2018_wav--1.midi,1091.69094891,8038
+train/0124,train,Edvard Grieg,"Lyric Piece in A Minor, “Waltz,” Op. 12 No. 2",2014/MIDI-UNPROCESSED_21-22_R1_2014_MID--AUDIO_21_R1_2014_wav--1.midi,111.434183437,624
+train/0125,train,Sergei Rachmaninoff,Prelude Op. 23 No. 4 in D Major,2015/MIDI-Unprocessed_R1_D1-9-12_mid--AUDIO-from_mp3_11_R1_2015_wav--4.midi,264.132291667,1344
+train/0126,train,Franz Schubert,Sonata in B-flat Major D. 962,2009/MIDI-Unprocessed_21_R2_2009_01_ORIG_MID--AUDIO_21_R2_2009_21_R2_2009_03_WAV.midi,216.3032025,3141
+train/0127,train,Johann Sebastian Bach,"Prelude & Fugue in B flat minor, Book I, BWV 867",2013/ORIG-MIDI_01_7_6_13_Group__MID--AUDIO_02_R1_2013_wav--1.midi,323.019174844,1519
+train/0128,train,Johann Sebastian Bach,"Prelude from English Suite No. 6 in D Minor, BWV 811",2013/ORIG-MIDI_01_7_6_13_Group__MID--AUDIO_01_R1_2013_wav--1.midi,444.076746094,4543
+train/0129,train,Domenico Scarlatti,"Sonata in B Minor, K. 197",2009/MIDI-Unprocessed_14_R1_2009_01-05_ORIG_MID--AUDIO_14_R1_2009_14_R1_2009_04_WAV.midi,298.063270313,1587
+train/0130,train,Joseph Haydn,"Sonata in C Major, Hob. XVI/50",2009/MIDI-Unprocessed_12_R1_2009_03-05_ORIG_MID--AUDIO_12_R1_2009_12_R1_2009_03_WAV.midi,885.980684531,6737
+train/0131,train,Isaac Albéniz,Iberia Book II,2006/MIDI-Unprocessed_05_R1_2006_01-05_ORIG_MID--AUDIO_05_R1_2006_03_Track03_wav.midi,1245.62375438,11356
+train/0132,train,Ludwig van Beethoven,"Fantasia, Op. 77",2014/MIDI-UNPROCESSED_14-15_R1_2014_MID--AUDIO_15_R1_2014_wav--1.midi,527.932164375,5004
+train/0133,train,Joseph Haydn,"Sonata in E-flat Major, Hob. XVI:52, First Movement",2011/MIDI-Unprocessed_01_R1_2011_MID--AUDIO_R1-D1_04_Track04_wav.midi,326.69839125,3349
+train/0134,train,Franz Schubert,Sonata in A D961,2006/MIDI-Unprocessed_08_R2_2006_01_ORIG_MID--AUDIO_08_R2_2006_03_Track03_wav.midi,844.489005937,9005
+train/0135,train,Johann Sebastian Bach,"Prelude and Fugue in C-sharp Major, WTC I",2008/MIDI-Unprocessed_02_R1_2008_01-05_ORIG_MID--AUDIO_02_R1_2008_wav--1.midi,180.019852031,2246
+train/0136,train,Ludwig van Beethoven,"Sonata No. 21 in C major, Op. 53, “Waldstein,” I. Allegro con brio",2014/MIDI-UNPROCESSED_01-03_R1_2014_MID--AUDIO_03_R1_2014_wav--3.midi,470.289326719,6515
+train/0137,train,Pyotr Ilyich Tchaikovsky / Sergei Rachmaninoff,Lullaby,2006/MIDI-Unprocessed_13_R1_2006_01-06_ORIG_MID--AUDIO_13_R1_2006_04_Track04_wav.midi,236.329891875,1608
+train/0138,train,Sergei Rachmaninoff,"Prelude Op. 23, No. 2",2004/MIDI-Unprocessed_XP_08_R1_2004_04-06_ORIG_MID--AUDIO_08_R1_2004_04_Track04_wav.midi,168.511255027,3301
+train/0139,train,Johann Sebastian Bach,"Toccata in E Minor, BWV 914",2008/MIDI-Unprocessed_12_R2_2008_01-04_ORIG_MID--AUDIO_12_R2_2008_wav--1.midi,419.617635937,2980
+train/0140,train,Ludwig van Beethoven,"Sonata No. 28 in A Major, Op. 101 (Complete)",2014/MIDI-UNPROCESSED_16-18_R1_2014_MID--AUDIO_17_R1_2014_wav--1.midi,1162.39066453,9304
+train/0141,train,Frédéric Chopin,"Barcarolle in F-sharp Major, Op. 60",2013/ORIG-MIDI_03_7_10_13_Group_MID--AUDIO_18_R3_2013_wav--1.midi,499.187535,4634
+train/0142,train,Robert Schumann,"Sonata No. 1 in F-sharp Minor, Op. 11",2009/MIDI-Unprocessed_13_R1_2009_04_ORIG_MID--AUDIO_13_R1_2009_13_R1_2009_04_WAV.midi,1582.88703891,18443
+train/0143,train,Frédéric Chopin,Etude Op. 25 No. 10,2013/ORIG-MIDI_02_7_7_13_Group__MID--AUDIO_18_R1_2013_wav--5.midi,250.193392969,3527
+train/0144,train,Frédéric Chopin,"Ballade No. 1 in G Minor, Op. 23",2004/MIDI-Unprocessed_SMF_12_01_2004_01-05_ORIG_MID--AUDIO_12_R1_2004_07_Track07_wav.midi,551.649013656,5156
+train/0145,train,Franz Schubert,"Sonata in C Minor, D958",2004/MIDI-Unprocessed_XP_19_R2_2004_01_ORIG_MID--AUDIO_19_R2_2004_01_Track01_wav.midi,452.828792356,4945
+train/0146,train,Ludwig van Beethoven,"Sonata in E Major, Op. 109",2018/MIDI-Unprocessed_Recital5-7_MID--AUDIO_05_R1_2018_wav--1.midi,1114.77319078,8552
+train/0147,train,Felix Mendelssohn,"Variations Serieuses, Op. 54",2013/ORIG-MIDI_03_7_10_13_Group_MID--AUDIO_15_R3_2013_wav--1.midi,614.557344844,7319
+train/0148,train,Franz Schubert,"Sonata in C Minor, D958",2018/MIDI-Unprocessed_Schubert7-9_MID--AUDIO_11_R2_2018_wav.midi,1631.10547359,16662
+train/0149,train,Alexander Scriabin,"Sonata No. 2 in G-sharp Minor, Op. 19",2018/MIDI-Unprocessed_Recital17-19_MID--AUDIO_18_R1_2018_wav--2.midi,685.005992344,6220
+validation/0000,validation,César Franck,"Prelude, Choral et Fugue",2018/MIDI-Unprocessed_Recital9-11_MID--AUDIO_10_R1_2018_wav--5.midi,1021.9006875,8209
+validation/0001,validation,César Franck,Prel./Chor./Fug.,2006/MIDI-Unprocessed_22_R1_2006_01-04_ORIG_MID--AUDIO_22_R1_2006_02_Track02_wav.midi,1188.161205,8231
+validation/0002,validation,Robert Schumann,"Sonata No. 2 in G Minor, Op. 22 (Complete)",2014/MIDI-UNPROCESSED_04-05_R1_2014_MID--AUDIO_04_R1_2014_wav--3.midi,1128.44438438,12107
+validation/0003,validation,Frédéric Chopin,"Mazurka in G-sharp Minor, Op. 33, No. 1",2008/MIDI-Unprocessed_07_R2_2008_01-05_ORIG_MID--AUDIO_07_R2_2008_wav--2.midi,94.3936021875,509
+validation/0004,validation,Felix Mendelssohn,"Rondo Capriccioso in E Minor, Op. 14",2013/ORIG-MIDI_02_7_6_13_Group__MID--AUDIO_06_R1_2013_wav--4.midi,362.836175625,4869
+validation/0005,validation,Johann Sebastian Bach,"Prelude and Fugue in F-sharp Minor, WTC II , BWV 883",2015/MIDI-Unprocessed_R1_D1-9-12_mid--AUDIO-from_mp3_10_R1_2015_wav--1.midi,348.580208333,2432
+validation/0006,validation,Frédéric Chopin,Nocturne Op. 27 No. 2 in D-flat Major,2015/MIDI-Unprocessed_R1_D2-21-22_mid--AUDIO-from_mp3_22_R1_2015_wav--4.midi,351.594791667,1839
+validation/0007,validation,Alexander Scriabin,"5 Preludes, Op.15",2009/MIDI-Unprocessed_07_R1_2009_04-05_ORIG_MID--AUDIO_07_R1_2009_07_R1_2009_04_WAV.midi,400.557825938,2354
+validation/0008,validation,Frédéric Chopin,Nocturne in Db,2006/MIDI-Unprocessed_19_R1_2006_01-07_ORIG_MID--AUDIO_19_R1_2006_07_Track07_wav.midi,355.499110313,5127
+validation/0009,validation,Alexander Scriabin,"Sonata No. 4 in F-sharp Major ,Op.30",2013/ORIG-MIDI_01_7_6_13_Group__MID--AUDIO_03_R1_2013_wav--4.midi,440.110403906,5600
+validation/0010,validation,Felix Mendelssohn,"Rondo Capriccioso in E Minor, Op. 14",2011/MIDI-Unprocessed_16_R1_2011_MID--AUDIO_R1-D6_15_Track15_wav.midi,359.457439688,4914
+validation/0011,validation,Franz Schubert,"""Der Mueller und der Bach""",2009/MIDI-Unprocessed_08_R1_2009_01-04_ORIG_MID--AUDIO_08_R1_2009_08_R1_2009_02_WAV.midi,336.379204219,2048
+validation/0012,validation,Johann Sebastian Bach,"Prelude and Fugue in F-sharp Minor, WTC II",2008/MIDI-Unprocessed_05_R1_2008_01-04_ORIG_MID--AUDIO_05_R1_2008_wav--1.midi,437.084231719,2328
+validation/0013,validation,Johannes Brahms,"Sonata No. 1 in C Major, Op. 1",2009/MIDI-Unprocessed_09_R1_2009_05-06_ORIG_MID--AUDIO_09_R1_2009_09_R1_2009_05_WAV.midi,1577.25002531,16174
+validation/0014,validation,Wolfgang Amadeus Mozart,"Sonata in F Major, K533/K494",2018/MIDI-Unprocessed_Recital17-19_MID--AUDIO_17_R1_2018_wav--3.midi,1068.75160219,7533
+validation/0015,validation,Frédéric Chopin,"Berceuse, Op. 57",2011/MIDI-Unprocessed_25_R3_2011_MID--AUDIO_R3-D9_05_Track05_wav.midi,293.0552625,1716
+validation/0016,validation,Franz Liszt,"Hungarian Rhapsody No. 12, S. 244/12",2011/MIDI-Unprocessed_03_R1_2011_MID--AUDIO_R1-D1_19_Track19_wav.midi,566.314871719,7250
+validation/0017,validation,Sergei Rachmaninoff,"Elegie in E-flat Minor, Op. 3 No. 1",2013/ORIG-MIDI_01_7_6_13_Group__MID--AUDIO_01_R1_2013_wav--3.midi,302.103063281,1751
+validation/0018,validation,Ludwig van Beethoven,"Andante favori in F Major, WoO 57",2018/MIDI-Unprocessed_Chamber6_MID--AUDIO_20_R3_2018_wav--1.midi,524.024582813,4152
+validation/0019,validation,Ludwig van Beethoven,"Sonata No. 27 in E Minor, Op. 90, First Movement",2008/MIDI-Unprocessed_07_R1_2008_01-04_ORIG_MID--AUDIO_07_R1_2008_wav--2.midi,308.53601625,2628
+validation/0020,validation,Sergei Rachmaninoff,Etude Tableaux Op. 39 No. 6 in A Minor,2008/MIDI-Unprocessed_09_R1_2008_01-05_ORIG_MID--AUDIO_09_R1_2008_wav--4.midi,153.79258125,2562
+validation/0021,validation,Wolfgang Amadeus Mozart,"Sonata in C Major, K279",2015/MIDI-Unprocessed_R1_D2-13-20_mid--AUDIO-from_mp3_18_R1_2015_wav--3.midi,598.585416667,4947
+validation/0022,validation,Frédéric Chopin,Nocturne Op. 62 No. 1 in B Major,2017/MIDI-Unprocessed_072_PIANO072_MID--AUDIO-split_07-08-17_Piano-e_1-06_wav--3.midi,405.313184896,2128
+validation/0023,validation,Sergei Rachmaninoff,"Etude-Tableaux, Opus 33 No. 3 in C Minor",2004/MIDI-Unprocessed_SMF_02_R1_2004_01-05_ORIG_MID--AUDIO_02_R1_2004_06_Track06_wav.midi,267.438313619,1181
+validation/0024,validation,Franz Liszt / Vladimir Horowitz,Hungarian Rhapsody No. 15 (Horowitz edition),2008/MIDI-Unprocessed_09_R3_2008_01-07_ORIG_MID--AUDIO_09_R3_2008_wav--7.midi,308.576080313,5589
+test/0000,test,Robert Schumann,"Toccata in C Major, Opus 7",2004/MIDI-Unprocessed_SMF_02_R1_2004_01-05_ORIG_MID--AUDIO_02_R1_2004_10_Track10_wav.midi,312.655060571,6369
+test/0001,test,Ludwig van Beethoven,"Sonata No. 18 in E-flat Major, Op. 31 No. 3, First Movement",2008/MIDI-Unprocessed_18_R1_2008_01-04_ORIG_MID--AUDIO_18_R1_2008_wav--2.midi,352.347404063,3213
+test/0002,test,Sergei Rachmaninoff,Prelude Op. 32 No. 8 in A Minor,2015/MIDI-Unprocessed_R1_D1-9-12_mid--AUDIO-from_mp3_11_R1_2015_wav--5.midi,109.870833333,1400
+test/0003,test,Joseph Haydn,"Sonata in C Minor, Hob. XVI:20, 1st mov.",2013/ORIG-MIDI_02_7_7_13_Group__MID--AUDIO_19_R1_2013_wav--2.midi,322.507690313,2266
+test/0004,test,Johann Sebastian Bach,"Prelude and Fugue in G-sharp Minor, WTC I, BWV 863",2017/MIDI-Unprocessed_056_PIANO056_MID--AUDIO-split_07-07-17_Piano-e_1-05_wav--1.midi,268.404667717,1367
+test/0005,test,Franz Liszt,"Transcendental Etude No. 3 ""Paysage""",2008/MIDI-Unprocessed_04_R3_2008_01-07_ORIG_MID--AUDIO_04_R3_2008_wav--3.midi,260.515230938,1911
+test/0006,test,Ludwig van Beethoven,"Sonata No. 5 in C Minor, Op. 10 No. 1, I. Allegro molto e con brio",2015/MIDI-Unprocessed_R1_D2-13-20_mid--AUDIO-from_mp3_16_R1_2015_wav--2.midi,236.041666667,2113
+test/0007,test,Domenico Scarlatti,"Sonata in F Minor, K. 466",2017/MIDI-Unprocessed_083_PIANO083_MID--AUDIO-split_07-09-17_Piano-e_2_-06_wav--1.midi,239.784081463,1129
+test/0008,test,Frédéric Chopin,Polonaise-Fantasie Op. 61,2008/MIDI-Unprocessed_12_R1_2008_01-04_ORIG_MID--AUDIO_12_R1_2008_wav--4.midi,664.581333281,6004
+test/0009,test,Johann Sebastian Bach,"Prelude and Fugue in B-flat Minor, WTC II",2008/MIDI-Unprocessed_03_R1_2008_01-04_ORIG_MID--AUDIO_03_R1_2008_wav--1.midi,360.5338275,2945
+test/0010,test,Franz Liszt,"Transcendental Etude No. 11 ""Harmonies du Soir""",2008/MIDI-Unprocessed_04_R3_2008_01-07_ORIG_MID--AUDIO_04_R3_2008_wav--7.midi,607.479360469,5112
+test/0011,test,Frédéric Chopin,"Rondo in C minor, Op. 1",2013/ORIG-MIDI_01_7_6_13_Group__MID--AUDIO_04_R1_2013_wav--4.midi,496.481875313,5525
+test/0012,test,Frédéric Chopin,"Nocturne in B Major, Op. 9, No. 3",2014/MIDI-UNPROCESSED_01-03_R1_2014_MID--AUDIO_03_R1_2014_wav--4.midi,352.914978281,2401
+test/0013,test,Domenico Scarlatti,"Sonata in C Major, K. 132",2014/MIDI-UNPROCESSED_19-21_R3_2014_MID--AUDIO_21_R3_2014_wav--1.midi,241.6877925,1864
+test/0014,test,Robert Schumann,Toccata Op. 7,2006/MIDI-Unprocessed_06_R1_2006_01-04_ORIG_MID--AUDIO_06_R1_2006_02_Track02_wav.midi,311.429977031,6128
+test/0015,test,Franz Liszt,"Concert Etude ""Gnomenreigen""",2008/MIDI-Unprocessed_14_R1_2008_01-05_ORIG_MID--AUDIO_14_R1_2008_wav--3.midi,168.182257031,3097
+test/0016,test,Ludwig van Beethoven,"Sonata No. 10 in G Major, Op. 14 No. 2, First Movement",2011/MIDI-Unprocessed_09_R1_2011_MID--AUDIO_R1-D3_13_Track13_wav.midi,278.940693281,2609
+test/0017,test,Ludwig van Beethoven,"Sonata No. 5 in C Minor, Op. 10 No. 1, First Movement",2011/MIDI-Unprocessed_23_R1_2011_MID--AUDIO_R1-D9_03_Track03_wav.midi,271.508809687,2111
+test/0018,test,Sergei Rachmaninoff,Etude-Tableaux Op. 39 No. 5,2013/ORIG-MIDI_01_7_6_13_Group__MID--AUDIO_04_R1_2013_wav--3.midi,262.041671719,3947
+test/0019,test,Sergei Rachmaninoff,Prelude Op. 23 No. 6 in E-flat Major,2008/MIDI-Unprocessed_12_R3_2008_01-04_ORIG_MID--AUDIO_12_R3_2008_wav--3.midi,167.493155156,1248
+test/0020,test,Joseph Haydn,"Sonata in E flat Major, Hob. XVI: 49, I. Allegro",2015/MIDI-Unprocessed_R1_D1-1-8_mid--AUDIO-from_mp3_04_R1_2015_wav--2.midi,299.194791667,2625
+test/0021,test,Johann Sebastian Bach,"Prelude and Fugue in A-flat Major, WTC I, BWV 862",2013/ORIG-MIDI_01_7_6_13_Group__MID--AUDIO_04_R1_2013_wav--1.midi,208.19423625,1559
+test/0022,test,Claude Debussy,"Etude No. 7 ""Study in Chromatic Steps""",2004/MIDI-Unprocessed_SMF_17_R1_2004_03-06_ORIG_MID--AUDIO_20_R2_2004_12_Track12_wav--1.midi,134.376478304,1897
+test/0023,test,Ludwig van Beethoven,"Rondo a capriccioso ""Rage over a Lost Penny"", Op. 129",2018/MIDI-Unprocessed_Recital13-15_MID--AUDIO_14_R1_2018_wav--3.midi,359.744565469,5662
+test/0024,test,Richard Wagner / Franz Liszt,Isolde's Liebestod,2009/MIDI-Unprocessed_17_R1_2009_01-03_ORIG_MID--AUDIO_17_R1_2009_17_R1_2009_02_WAV.midi,430.775477344,4403
