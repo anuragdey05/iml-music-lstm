@@ -1,0 +1,255 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[margin=2.3cm]{geometry}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{caption}
+\usepackage{graphicx}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+
+% The first path works inside the repository, the second in a flat Overleaf upload.
+\graphicspath{{../results/figures/}{figures/}}
+
+\captionsetup{font=small,labelfont=bf}
+\setlength{\parskip}{0.4em}
+\setlength{\parindent}{0pt}
+
+% Everything marked with \todo must be filled in before submission.
+\newcommand{\todo}[1]{\textcolor{red}{\textbf{[TODO: #1]}}}
+
+\title{Next-Note Prediction and Piano Music Generation with an LSTM}
+\author{\todo{names and student IDs of all group members}\\[0.3em]
+  \small CS-3410 / MAT-3211 Introduction to Machine Learning\\
+  \small Final project, Option 2: Music Generation using Sequential Models}
+\date{\todo{submission date}}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent
+We train an LSTM to predict the next pitch in piano performances from MAESTRO v3.0.0 and use it to continue short seeds into new music.
+On 18,937 held-out predictions the LSTM reaches a perplexity of about 26, against 43.5 for a bigram baseline, and it beats that baseline on all 25 test pieces.
+Increasing the context from 32 to 128 notes makes no reliable difference.
+In generation, greedy decoding collapses into loops of two to four pitches. Sampling at temperature 1.0 comes closest to the pitch diversity of real music, although matching its statistics does not give the output long-range structure.
+\end{abstract}
+
+\section{Problem and research questions}
+
+Given the preceding notes of a piano performance, we predict the pitch of the next note. The same model then generates music: it predicts a note, adds it to the context, and repeats. We answer three questions.
+
+\begin{description}
+  \item[RQ1] How accurately does a sequential model predict the next note, compared with frequency-based baselines?
+  \item[RQ2] How does the length of the input sequence (32 or 128 notes) affect prediction?
+  \item[RQ3] How does the sampling strategy (greedy or temperature-based) affect the diversity and coherence of generated music?
+\end{description}
+
+\section{Data}
+
+We use the MIDI-only archive of MAESTRO v3.0.0~\cite{maestro}, which has 1,276 performances with official splits of 962 training, 137 validation and 177 test performances. To keep training manageable we take a seeded random subset of each official split (Table~\ref{tab:data}).
+
+\begin{table}[h]
+  \centering
+  \caption{Data used. Training windows are listed for context lengths 32 / 128.}
+  \label{tab:data}
+  \begin{tabular}{lrrrr}
+    \toprule
+    Split & Pieces & Notes & Hours & Windows (32 / 128) \\
+    \midrule
+    Training   & 150 & 757,759 & 21.99 & 107,629 / 105,574 \\
+    Validation & 25  & 118,178 & 3.67  & 3,679 / 911 \\
+    Test       & 25  & 78,905  & 2.14  & 18,937 shared targets \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\textbf{Parsing and tokenisation.} We collect all notes in a MIDI file and sort them by onset time. Simultaneous notes are ordered from the lowest pitch to the highest, so a piece always produces the same sequence. We keep only the pitch, an integer from 0 to 127, giving one token per note.
+
+\textbf{Windows.} Each example is $L$ consecutive pitches and the pitch that follows them. Windows are cut inside each piece and never cross from one piece to another. Training windows start every 7 notes, which gives both context lengths almost the same number of examples. Validation windows do not overlap.
+
+\textbf{Preventing leakage.} The official splits separate performances, so no performance appears in two splits. We also checked that none of the 25 test compositions appears under the same composer and title in our training subset. The baselines use training data only.
+
+\section{Model and training}
+
+An LSTM~\cite{lstm} reads the window one note at a time and updates a hidden state and a cell state. Its input, forget and output gates control what is stored, discarded and exposed. This lets it carry information across more steps than a plain recurrent network, whose gradients vanish more quickly. Table~\ref{tab:shapes} follows a batch through the model.
+
+\begin{table}[h]
+  \centering
+  \caption{Tensor shapes for batch size $B$ and context length $L$. The model has 897,152 parameters.}
+  \label{tab:shapes}
+  \begin{tabular}{lll}
+    \toprule
+    Step & Output shape & Meaning \\
+    \midrule
+    Input pitches                & $(B, L)$      & integers from 0 to 127 \\
+    Embedding                    & $(B, L, 64)$  & a learned vector for each pitch \\
+    Two-layer LSTM               & $(B, L, 256)$ & hidden state after every note \\
+    Last time step, dropout 0.2  & $(B, 256)$    & summary of the whole window \\
+    Linear layer                 & $(B, 128)$    & one score (logit) for each possible next pitch \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\textbf{Loss.} The next pitch is a categorical target, so we minimise the cross-entropy over $N$ examples,
+\begin{equation}
+  \mathcal{L} = -\frac{1}{N}\sum_{i=1}^{N} \log p\left(y_i \mid x_{i,1}, \dots, x_{i,L}\right),
+\end{equation}
+where $p$ is the softmax of the 128 logits. We report it in nats, along with perplexity $e^{\mathcal{L}}$: a perplexity of 26 means the model is as uncertain as a uniform choice among 26 pitches.
+
+\textbf{Choices.} The embedding lets the model learn which pitches behave alike instead of treating pitch numbers as quantities. We use two layers of 256 units because this still trains on a CPU in under two hours. We did not run a hyperparameter search. Training uses Adam~\cite{adam} with a learning rate of 0.002, halved when validation loss stalls, a batch size of 256 and gradient clipping at norm 1.0 to prevent exploding gradients. We stop after three epochs without improvement and keep the epoch with the lowest validation loss. The two configurations share all of these settings except the limit on epochs (10 for $L=32$, 8 for $L=128$). Figure~\ref{fig:curves} shows both runs.
+
+\begin{figure}[h]
+  \centering
+  \includegraphics[width=0.92\linewidth]{learning_curves.png}
+  \caption{Learning curves. Validation loss is lowest at epoch 4 for $L=32$ and epoch 5 for $L=128$. After that the models overfit: training loss keeps falling while validation loss rises.}
+  \label{fig:curves}
+\end{figure}
+
+\section{Next-note prediction}
+
+\textbf{Baselines.} The unigram baseline always predicts the training pitch frequencies. The bigram baseline predicts the next pitch from the previous pitch only, using training counts with add-one smoothing.
+
+\textbf{Fair comparison.} All models are scored on the same 18,937 targets: every fourth note from position 128 onwards in each test piece. Only the amount of context differs.
+
+\begin{table}[h]
+  \centering
+  \caption{Test results on the shared targets.}
+  \label{tab:results}
+  \begin{tabular}{lrrrr}
+    \toprule
+    Model & Cross-entropy & Perplexity & Top-1 & Top-5 \\
+    \midrule
+    Unigram baseline & 3.979 & 53.5 & 3.4\%  & 14.1\% \\
+    Bigram baseline  & 3.772 & 43.5 & 7.2\%  & 25.2\% \\
+    LSTM, $L=32$     & 3.269 & 26.3 & 12.6\% & 42.7\% \\
+    LSTM, $L=128$    & 3.265 & 26.2 & 13.1\% & 43.7\% \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\subsection*{RQ1: the LSTM clearly beats the baselines}
+
+Perplexity falls from 43.5 for the bigram to about 26, and top-5 accuracy rises from 25\% to about 43\%. The gain is consistent: the $L=128$ model has a lower perplexity than the bigram on every one of the 25 test pieces (Figure~\ref{fig:pieces}). Since the bigram sees only one previous note, this shows that the notes before it carry useful information.
+
+Top-1 accuracy stays low at about 13\%. Many continuations are musically plausible, and the model has no timing information to tell whether the next note belongs to the current chord. Top-5 accuracy and perplexity are therefore more informative here.
+
+\subsection*{RQ2: longer context makes no reliable difference}
+
+The $L=128$ model scores slightly better in Table~\ref{tab:results}, so we tested whether the gap is larger than the variation between pieces. Predictions within a piece are related, so we used a bootstrap over whole pieces: we resampled the 25 test pieces with replacement 1,000 times and recomputed the difference each time.
+
+\begin{table}[h]
+  \centering
+  \caption{Difference between the models ($L=32$ minus $L=128$) with 95\% bootstrap intervals. Both intervals contain zero.}
+  \label{tab:bootstrap}
+  \begin{tabular}{lrr}
+    \toprule
+    Metric & Difference & 95\% interval \\
+    \midrule
+    Cross-entropy (nats)               & $0.004$  & $[-0.010,\ 0.019]$ \\
+    Top-1 accuracy (percentage points) & $-0.46$  & $[-1.09,\ 0.14]$ \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+Neither difference can be told apart from zero, and $L=128$ is better on only 14 of the 25 pieces. Four times as much context gave no measurable benefit in this setup. One likely reason is that most of the predictable information is local, in the current chord and the last few notes. Another is that an LSTM has to compress the whole window into one fixed-size state, so distant notes may be lost. We did not test these explanations separately.
+
+The difficulty of a piece matters far more than the context length: perplexity for $L=128$ ranges from 14 to 32 across the test pieces.
+
+\begin{figure}[h]
+  \centering
+  \includegraphics[width=0.8\linewidth]{per_piece_perplexity.png}
+  \caption{Perplexity on each test piece. The bigram is always worse than both LSTMs, while the two LSTMs swap places from piece to piece.}
+  \label{fig:pieces}
+\end{figure}
+
+\section{Music generation}
+
+\textbf{Method.} The seed is 128 consecutive real notes, starting one third of the way into a held-out test piece. We use three seeds: Liszt's \emph{Gnomenreigen}, Chopin's Nocturne Op.~9 No.~3 and Rachmaninoff's Prelude Op.~23 No.~6. The $L=128$ model extends each seed by 200 notes, one at a time. \emph{Greedy} decoding always takes the most probable pitch. \emph{Temperature} sampling draws from
+\begin{equation}
+  p_T(k) = \frac{\exp(z_k / T)}{\sum_{j} \exp(z_j / T)},
+\end{equation}
+where $z_k$ is the logit for pitch $k$. Values of $T$ below 1 favour likely notes, and values above 1 flatten the distribution. All methods use the same seeds. Table~\ref{tab:generation} summarises the results.
+
+\textbf{MIDI reconstruction.} The model predicts only pitch, so every note is written with a fixed duration of 0.25 seconds, one after another. Seed notes have velocity 50 and generated notes velocity 80, which makes the start of the continuation audible. The 12 generated files, and the three real continuations for comparison, are in \texttt{results/midi/}.
+
+\begin{table}[h]
+  \centering
+  \caption{Statistics of the 200-note continuations, averaged over the three seeds. ``Repeated patterns'' is the share of 4-note patterns that already occurred in the same continuation.}
+  \label{tab:generation}
+  \begin{tabular}{lrrrrr}
+    \toprule
+    Decoding & \shortstack[r]{Unique\\pitches} & \shortstack[r]{Pitch entropy\\(bits)} & \shortstack[r]{Immediate\\repeats} & \shortstack[r]{Repeated\\patterns} & \shortstack[r]{Pitch range\\(semitones)} \\
+    \midrule
+    Real continuation & 40.7 & 4.88 & 0.3\% & 2.5\%  & 50.7 \\
+    Greedy            & 3.3  & 1.12 & 0.2\% & 97.3\% & 18.3 \\
+    $T=0.7$           & 29.7 & 3.64 & 9.9\% & 13.7\% & 56.7 \\
+    $T=1.0$           & 45.0 & 4.91 & 2.7\% & 0.3\%  & 63.7 \\
+    $T=1.3$           & 52.0 & 5.29 & 2.2\% & 0.0\%  & 71.0 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\begin{figure}[h]
+  \centering
+  \includegraphics[width=0.92\linewidth]{pianoroll_seed0.png}
+  \caption{Seed 0 (grey) and three continuations (red). Greedy decoding alternates between two pitches an octave apart.}
+  \label{fig:pianoroll}
+\end{figure}
+
+\subsection*{RQ3: sampling trades repetition for randomness}
+
+\textbf{Greedy decoding fails.} It falls into a loop of two to four pitches, and 97\% of its 4-note patterns are repeats (Figure~\ref{fig:pianoroll}). Once a short pattern fills the context, the most probable next note is the one that continues it, so the loop reinforces itself. The same behaviour is known from language models~\cite{degeneration}.
+
+\textbf{Temperature controls diversity.} At $T=0.7$ the output escapes the loop but still repeats more than real music: about 10\% of its notes repeat the previous pitch, against 0.3\% in the real continuations. $T=1.0$ comes closest to real music in pitch entropy (4.91 against 4.88 bits). $T=1.3$ goes beyond it in both variety and range.
+
+\textbf{Diversity is not coherence.} Real music returns to some of its patterns (2.5\%), while samples at $T=1.0$ almost never do (0.3\%). They use a realistic mix of pitches without developing a recurring idea.
+
+\textbf{Listening.} \todo{Listen to the files in results/midi and replace this text with 3--5 sentences. For each of greedy, T = 0.7, 1.0 and 1.3: does it stay in the key of the seed? Can you hear any phrases? At what point does it stop sounding like the seed?}
+
+\section{Limitations}
+
+\begin{itemize}
+  \item \textbf{Pitch only.} Rhythm, note length and dynamics are not modelled, so all output has a mechanical, even pulse.
+  \item \textbf{Flattened chords.} A chord becomes several separate notes in ascending order. Some predictions therefore complete a chord instead of continuing a melody, and generated chords are played as a run of single notes.
+  \item \textbf{Loss of musical structure.} The model sees at most 128 notes. It has no notion of bars, phrases or form, and nothing encourages it to bring back a theme.
+  \item \textbf{One training run per model.} The intervals in Table~\ref{tab:bootstrap} cover the choice of test pieces, not the randomness of training. Repeating the training with several seeds would give a stronger answer to RQ2.
+  \item \textbf{Different validation sets.} Early stopping used 3,679 windows for $L=32$ and only 911 for $L=128$, so the stopping point for $L=128$ is noisier.
+  \item \textbf{Small scale.} We use 150 of the 962 training pieces, and both models overfit within five epochs. The generation statistics come from three seeds only.
+\end{itemize}
+
+\section{Conclusions}
+
+An LSTM predicts the next pitch much better than frequency baselines (RQ1). Extending its context from 32 to 128 notes gives no reliable improvement (RQ2). Decoding has a large effect on the music: greedy decoding loops, and $T=1.0$ best matches the pitch diversity of real performances, but without their structure (RQ3). The most useful next steps are to add timing and duration tokens, to train on the full dataset with several seeds, and to compare with a Transformer, which can attend directly to distant notes.
+
+\section*{Data, licence and reproducibility}
+
+MAESTRO v3.0.0 is licensed under CC BY-NC-SA 4.0. The generated MIDI files are shared under the same licence for non-commercial use. All random choices are seeded. The README explains how to run the notebook, which reproduces every table and figure here from the saved checkpoints.
+
+\begin{thebibliography}{9}
+\bibitem{maestro}
+C.~Hawthorne, A.~Stasyuk, A.~Roberts, I.~Simon, C.-Z.~A. Huang, S.~Dieleman, E.~Elsen, J.~Engel and D.~Eck.
+Enabling factorized piano music modeling and generation with the MAESTRO dataset.
+\emph{International Conference on Learning Representations (ICLR)}, 2019.
+
+\bibitem{lstm}
+S.~Hochreiter and J.~Schmidhuber.
+Long short-term memory.
+\emph{Neural Computation}, 9(8):1735--1780, 1997.
+
+\bibitem{adam}
+D.~P. Kingma and J.~Ba.
+Adam: a method for stochastic optimization.
+\emph{International Conference on Learning Representations (ICLR)}, 2015.
+
+\bibitem{degeneration}
+A.~Holtzman, J.~Buys, L.~Du, M.~Forbes and Y.~Choi.
+The curious case of neural text degeneration.
+\emph{International Conference on Learning Representations (ICLR)}, 2020.
+\end{thebibliography}
+
+\end{document}

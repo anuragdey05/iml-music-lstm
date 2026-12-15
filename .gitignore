@@ -3,3 +3,5 @@ cache/
 maestro-v3.0.0/
 *.zip
 .ipynb_checkpoints/
+.venv/
+
