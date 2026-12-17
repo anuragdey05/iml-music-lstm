@@ -1,48 +1,27 @@
 {
   "config": {
     "cache": "cache/maestro_pitches.npz",
-    "seq_len": 128,
+    "sequence_length": 128,
     "max_train_windows": 100000,
-    "hidden": 256,
-    "layers": 2,
+    "hidden_size": 256,
+    "number_of_layers": 2,
     "epochs": 8,
-    "batch": 256,
-    "lr": 0.002,
+    "batch_size": 256,
+    "learning_rate": 0.002,
     "patience": 3,
     "name": "L128",
     "seed": 0
   },
   "data": {
     "train_windows": 105574,
-    "val_windows": 911,
-    "test_windows": 602,
+    "validation_windows": 911,
     "train_stride": 7
   },
-  "test": {
-    "cross_entropy": 3.246464252471924,
-    "perplexity": 25.699312805855897,
-    "top1": 0.15614618360996246,
-    "top5": 0.4451827108860016
-  },
-  "val": {
+  "validation": {
     "cross_entropy": 3.358966112136841,
     "perplexity": 28.75944146563128,
-    "top1": 0.13282108306884766,
-    "top5": 0.4039517045021057
+    "top1_accuracy": 0.13282108306884766,
+    "top5_accuracy": 0.4039517045021057
   },
-  "baselines_test": {
-    "unigram": {
-      "cross_entropy": 3.9429993629455566,
-      "perplexity": 51.57305586483684,
-      "top1": 0.039867110550403595,
-      "top5": 0.1312292367219925
-    },
-    "bigram": {
-      "cross_entropy": 3.720184326171875,
-      "perplexity": 41.272000917457014,
-      "top1": 0.08970099687576294,
-      "top5": 0.24916943907737732
-    }
-  },
-  "params": 897152
+  "parameters": 897152
 }
