@@ -93,6 +93,7 @@ This runs assert-based checks for within-piece windowing, `PitchLSTM` output sha
 │   ├── figures/             # PNG figures written by src/plots.py
 │   └── midi/                # Generated and real continuation MIDI files
 ├── IML_Final_Project_Report.pdf  # Final written report
+├── report/                  # LaTeX source (report.tex) and a copy of the report PDF
 └── presentation/            # Slides and viva notes (separate from the project code)
 ```
 
