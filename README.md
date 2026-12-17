@@ -92,8 +92,7 @@ This runs assert-based checks for within-piece windowing, `PitchLSTM` output sha
 │   ├── maestro_pitches_pieces.csv, maestro_pitches_summary.json  # Pieces used and totals per split
 │   ├── figures/             # PNG figures written by src/plots.py
 │   └── midi/                # Generated and real continuation MIDI files
-├── IML_Final_Project_Report.pdf  # Final written report
-├── report/                  # LaTeX source (report.tex) and a copy of the report PDF
+├── report/                  # Final written report (IML_Final_Project_Report.pdf) and its LaTeX source
 └── presentation/            # Slides and viva notes (separate from the project code)
 ```
 
